@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="39.810" tests="9" failures="3">
+  <testsuite name="Root Suite" timestamp="2025-09-18T06:04:39" tests="0" file="cypress\e2e\login.cy.js" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Dashboard Page" timestamp="2025-09-18T06:04:39" tests="9" time="39.807" failures="3">
+    <testcase name="Dashboard Page renders AppBar with title" time="4.441" classname="renders AppBar with title">
+    </testcase>
+    <testcase name="Dashboard Page shows desktop menu items" time="2.869" classname="shows desktop menu items">
+    </testcase>
+    <testcase name="Dashboard Page renders heading and description" time="2.818" classname="renders heading and description">
+    </testcase>
+    <testcase name="Dashboard Page renders all stat cards" time="2.666" classname="renders all stat cards">
+    </testcase>
+    <testcase name="Dashboard Page renders reminder table with rows" time="2.713" classname="renders reminder table with rows">
+    </testcase>
+    <testcase name="Dashboard Page paginates correctly" time="2.865" classname="paginates correctly">
+    </testcase>
+    <testcase name="Dashboard Page opens drawer in mobile view and shows items" time="0.000" classname="opens drawer in mobile view and shows items">
+      <failure message="Timed out retrying after 4000ms: Expected to find element: `button[aria-label=&apos;open drawer&apos;]`, but never found it." type="AssertionError"><![CDATA[AssertionError: Timed out retrying after 4000ms: Expected to find element: `button[aria-label='open drawer']`, but never found it.
+    at Context.eval (webpack://frontend/./cypress/e2e/login.cy.js:59:7)]]></failure>
+    </testcase>
+    <testcase name="Dashboard Page renders charts" time="0.000" classname="renders charts">
+      <failure message="Timed out retrying after 4000ms: Expected to find content: &apos;Reminders Over Time&apos; but never did." type="AssertionError"><![CDATA[AssertionError: Timed out retrying after 4000ms: Expected to find content: 'Reminders Over Time' but never did.
+    at Context.eval (webpack://frontend/./cypress/e2e/login.cy.js:67:39)]]></failure>
+    </testcase>
+    <testcase name="Dashboard Page opens profile menu when clicked" time="0.000" classname="opens profile menu when clicked">
+      <failure message="Timed out retrying after 4000ms: Expected to find element: `svg[data-testid=&quot;AccountCircleIcon&quot;]`, but never found it." type="AssertionError"><![CDATA[AssertionError: Timed out retrying after 4000ms: Expected to find element: `svg[data-testid="AccountCircleIcon"]`, but never found it.
+    at Context.eval (webpack://frontend/./cypress/e2e/login.cy.js:74:7)]]></failure>
+    </testcase>
+  </testsuite>
+</testsuites>
